@@ -1,0 +1,142 @@
+{
+    "public_identifier": "lexfridman",
+    "profile_pic_url": "https: //s3.us-west-000.backblazeb2.com/proxycurl/person/lexfridman/profile?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0004d7f56a0400b0000000001%2F20240322%2Fus-west-000%2Fs3%2Faws4_request&X-Amz-Date=20240322T232323Z&X-Amz-Expires=3600&X-Amz-SignedHeaders=host&X-Amz-Signature=be0ac4f5b56647fa5e5d04735f98337c8fbd42a4027f198aecd02455a53716ce",
+    "background_cover_image_url": "https: //s3.us-west-000.backblazeb2.com/proxycurl/person/lexfridman/cover?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=0004d7f56a0400b0000000001%2F20240322%2Fus-west-000%2Fs3%2Faws4_request&X-Amz-Date=20240322T232323Z&X-Amz-Expires=3600&X-Amz-SignedHeaders=host&X-Amz-Signature=43b83882fce92e687684d60cf0c832aab0166271ce04213b8141dcb7ba26c8e6",
+    "first_name": "Lex",
+    "last_name": "Fridman",
+    "full_name": "LexFridman",
+    "follower_count": 1277219,
+    "occupation": "ResearchScientistatMassachusettsInstituteofTechnology(MIT)",
+    "headline": "ResearchScientist, MIT",
+    "summary": "ResearchinAI,human-robotinteraction,autonomousvehicles,andmachinelearningatMIT.",
+    "country": "US",
+    "country_full_name": "UnitedStatesofAmerica",
+    "city": "Cambridge",
+    "state": "Massachusetts",
+    "experiences": [
+        {
+            "starts_at": {
+                "day": 1,
+                "month": 1,
+                "year": 2015
+            },
+            "ends_at": null,
+            "company": "MassachusettsInstituteofTechnology(MIT)",
+            "company_linkedin_profile_url": "https: //www.linkedin.com/company/mit",
+            "title": "ResearchScientist",
+            "description": "Research in human-centered AI, especially in the context of autonomous vehicles. I'm particularly interested in understanding human-robot collaboration and engineering learning-based methods that enrich that collaboration.",
+            "location": null,
+            "logo_url": "https: //media.licdn.com/dms/image/D560BAQH-UXRfIDIKug/company-logo_400_400/0/1689799729035/mit_logo?e=1709164800&v=beta&t=X2nUahk7JkzO7BAPFbuiAPdgT-45H1HXEiiV-kevEOI"
+        },
+        {
+            "starts_at": {
+                "day": 1,
+                "month": 1,
+                "year": 2014
+            },
+            "ends_at": {
+                "day": 31,
+                "month": 12,
+                "year": 2015
+            },
+            "company": "Google",
+            "company_linkedin_profile_url": "https: //www.linkedin.com/company/google",
+            "title": "Researcher",
+            "description": "Machinelearningresearchwithafocusonactiveauthentication.",
+            "location": "MountainView,CA",
+            "logo_url": "https: //media.licdn.com/dms/image/C4D0BAQHiNSL4Or29cg/company-logo_400_400/0/1631311446380?e=1709164800&v=beta&t=ydqMKFFNGrxLMMSCwXWuMptbVIF81MkguzTUBMnjdP0"
+        }
+    ],
+    "education": [
+        {
+            "starts_at": {
+                "day": 1,
+                "month": 1,
+                "year": 2014
+            },
+            "ends_at": null,
+            "field_of_study": "ComputerScience",
+            "degree_name": "DoctorofPhilosophy(Ph.D.)",
+            "school": "DrexelUniversity",
+            "school_linkedin_profile_url": "https: //www.linkedin.com/company/5164/",
+            "description": null,
+            "logo_url": "https: //media.licdn.com/dms/image/C510BAQEqp_nXWmHi6Q/company-logo_400_400/0/1631320003902?e=1709164800&v=beta&t=GC1W0akFZQBpZpm-Zogc74AbCxWm8VygLaEyYLYT498",
+            "grade": null,
+            "activities_and_societies": null
+        }
+    ],
+    "languages": [
+        "English",
+        "Russian"
+    ],
+    "accomplishment_organisations": [],
+    "accomplishment_publications": [
+        {
+            "name": "ActiveAuthenticationonMobileDevicesviaStylometry,GPSLocation,WebBrowsingBehavior,andApplicationUsagePatterns",
+            "publisher": "IEEESystemsJournal",
+            "published_on": null,
+            "description": "Active authentication is the problem of continuously verifying the identity of a person based on behavioral aspects of their interaction with a computing device. In this study, we collect and analyze behavioral biometrics data from 200 subjects, each using their personal Android mobile device for a period of at least 30 days. This dataset is novel in the context of active authentication due to its size, duration, number of modalities, and absence of restrictions on tracked activity. The geographical colocation of the subjects in the study is representative of a large closed-world environment such as an organization where the unauthorized user of a device is likely to be an insider threat: coming from within the organization. We consider four biometric modalities: (1) text entered via soft keyboard, (2) applications used, (3) websites visited, and (4) physical location of the device as determined from GPS (when outdoors) or WiFi (when indoors). We implement and test a classifier for each modality and organize the classifiers as a parallel binary decision fusion architecture. We are able to characterize the performance of the system with respect to intruder detection time and to quantify the contribution of each modality to the overall performance."
+        }
+    ],
+    "accomplishment_honors_awards": [],
+    "accomplishment_patents": [],
+    "accomplishment_courses": [],
+    "accomplishment_projects": [],
+    "accomplishment_test_scores": [],
+    "volunteer_work": [],
+    "certifications": [],
+    "connections": null,
+    "people_also_viewed": [
+        {
+            "link": "https: //www.linkedin.com/in/surag-nair-0b0597ab",
+            "name": "SuragNair",
+            "summary": "CSPhDStudentatStanfordUniversity",
+            "location": null
+        },
+        {
+            "link": "https: //www.linkedin.com/in/ian-goodfellow-b7187213",
+            "name": "IanGoodfellow",
+            "summary": "ResearchScientist",
+            "location": null
+        },
+        {
+            "link": "https: //www.linkedin.com/in/aishwarya-srinivasan",
+            "name": "AishwaryaSrinivasan",
+            "summary": "SeniorAIAdvocate|LinkedInTopVoiceData&AI|EB1ARecipient|470k+Followers|Ex-Google,IBM",
+            "location": null
+        },
+        {
+            "link": "https: //www.linkedin.com/in/andrew-huberman",
+            "name": "AndrewHuberman",
+            "summary": "ProfessorandNeuroscientistatStanfordUniversityandHostoftheHubermanLabpodcast",
+            "location": null
+        },
+        {
+            "link": "https: //www.linkedin.com/in/carly-taylor-data",
+            "name": "CarlyTaylor,            M.Sc.",
+            "summary": "MachineLearning@CallofDuty|Founder|RebelDataScientist|Clickfollowtojoinacommunityofdata, gaming,andtechprofessionals🎮",
+            "location": null
+        }
+    ],
+    "recommendations": [],
+    "activities": [],
+    "similarly_named_profiles": [
+        {
+            "name": "LexFridman",
+            "link": "https: //www.linkedin.com/in/lex-fridman-033629230",
+            "summary": "--",
+            "location": "Cambridge,MA"
+        }
+    ],
+    "articles": [],
+    "groups": [],
+    "skills": [],
+    "inferred_salary": null,
+    "gender": null,
+    "birth_date": null,
+    "industry": null,
+    "extra": null,
+    "interests": [],
+    "personal_emails": [],
+    "personal_numbers": []
+}
